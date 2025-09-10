@@ -1,0 +1,20 @@
+{
+  "name": "calculatedebtcapcity",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.spec.js",
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jasmine"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jasmine": "^5.10.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ses": "^3.883.0",
+    "@aws-sdk/client-sqs": "^3.883.0"
+  }
+}
